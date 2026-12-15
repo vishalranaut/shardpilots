@@ -1,0 +1,32 @@
+{
+  "capacities": {
+    "a": 1,
+    "b": 1,
+    "c": 1
+  },
+  "shards": [
+    {
+      "id": "s1",
+      "current": "a",
+      "eligible": [
+        "a",
+        "b"
+      ]
+    },
+    {
+      "id": "s2",
+      "current": "a",
+      "eligible": [
+        "a"
+      ]
+    },
+    {
+      "id": "s3",
+      "current": "c",
+      "eligible": [
+        "b",
+        "c"
+      ]
+    }
+  ]
+}
